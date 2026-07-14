@@ -10,3 +10,10 @@ Fashion, fashion, fashion, fashion (워, let's go)
 Fashion, fashion, fashion, fashion (what, what, what?)
 내 티, five bucks, 바지는 만원
 Let's get it (yeah), let's go, fashion, fashion (huh, huh)
+
+
+
+안건호, 내가 산 옷 보고 뭐라고 말해도, 지켜 내 고집 (yeah)
+후르츠 찜해 놓은 상품에 있었던 벨트는, now on my 허리, huh
+Sorry, my granny, 요즘 왜 안 오니? 섭하신 동묘 할머니
+여긴 비행기, huh, L.A.에서 앨범을 끝내고, 멋있게 돌아와, back on my swag
