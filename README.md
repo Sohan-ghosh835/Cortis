@@ -17,3 +17,10 @@ Let's get it (yeah), let's go, fashion, fashion (huh, huh)
 후르츠 찜해 놓은 상품에 있었던 벨트는, now on my 허리, huh
 Sorry, my granny, 요즘 왜 안 오니? 섭하신 동묘 할머니
 여긴 비행기, huh, L.A.에서 앨범을 끝내고, 멋있게 돌아와, back on my swag
+
+
+
+Huh, huh, 외화 talk, huh, 환율 올라 매일 (빠빠)
+구제 판, got me looking fresh (빠빠)
+Pull up, boys, 샥샥 긁어내 (skrrt, skrrt)
+빈티지져스 (지져스)
