@@ -24,3 +24,10 @@ Huh, huh, 외화 talk, huh, 환율 올라 매일 (빠빠)
 구제 판, got me looking fresh (빠빠)
 Pull up, boys, 샥샥 긁어내 (skrrt, skrrt)
 빈티지져스 (지져스)
+
+
+
+동묘에서 모여, 마치 세미나
+홍대에서 모여, 우린 set it off (set it off)
+청-청-청담동 한가운데까지, spreading out (yeah, brr)
+Squad is on the way, but we can't wrap it up (yeah)
