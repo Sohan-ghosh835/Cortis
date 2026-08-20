@@ -31,3 +31,14 @@ Pull up, boys, 샥샥 긁어내 (skrrt, skrrt)
 홍대에서 모여, 우린 set it off (set it off)
 청-청-청담동 한가운데까지, spreading out (yeah, brr)
 Squad is on the way, but we can't wrap it up (yeah)
+
+
+
+Nae ti (Hoo), five bucks, bajineun manwon
+My vision myeot eoks, myeot jos, Bezos
+Dongmyo, wassup? Hongdae (What?), wassup? (Woah-woah)
+I make them famous, I call that "Fashion"
+Fashion (Hoo), fashion, fashion (What?), fashion
+Fashion, fashion, fashion, fashion
+Fashion, fashion, fashion (Woah), fashion (Let's go)
+Fashion, fashion (What?), fashion (What?), fashion
