@@ -34,9 +34,9 @@ Squad is on the way, but we can't wrap it up (yeah)
 
 
 
-Nae ti (Hoo), five bucks, bajineun manwon
-My vision myeot eoks, myeot jos, Bezos
-Dongmyo, wassup? Hongdae (What?), wassup? (Woah-woah)
+내 티 (Hoo), five bucks, 바지는 만원
+My vision 몇 억s, 몇 조s, Bezos
+동묘, wassup? 홍대 (What?), wassup? (Woah-woah)
 I make them famous, I call that "Fashion"
 Fashion (Hoo), fashion, fashion (What?), fashion
 Fashion, fashion, fashion, fashion
