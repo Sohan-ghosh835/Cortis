@@ -42,3 +42,10 @@ Fashion (Hoo), fashion, fashion (What?), fashion
 Fashion, fashion, fashion, fashion
 Fashion, fashion, fashion (Woah), fashion (Let's go)
 Fashion, fashion (What?), fashion (What?), fashion
+
+
+
+Fashion, fashion, fashion, fashion (brr, let's go)
+Fashion, fashion, fashion, fashion (what, what, what?)
+내 티, five bucks, 바지는 만원 (yeah)
+Let's get it, let's go (let's go), fashion, fashion
